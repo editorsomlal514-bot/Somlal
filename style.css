@@ -59,3 +59,18 @@ h2{font-size:clamp(42px,5vw,64px)}
 footer{padding:28px 7%;display:flex;justify-content:space-between;color:#8f8980;font-size:10px;letter-spacing:1px;font-family:Arial,sans-serif;border-top:1px solid #c5a87333}
 footer a{color:#c5a873;text-decoration:none}
 @media(max-width:650px){header{padding:0 5%}nav{gap:12px}nav a{font-size:10px}.hero{padding:70px 7%}.reel{height:200px}section:not(.hero){padding:70px 7%}.grid{grid-template-columns:1fr}footer{padding:25px 5%;gap:15px;flex-wrap:wrap}}
+.hero.teejay{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;text-align:left;padding:90px 7% 70px}
+.hero.teejay .intro,.hero.teejay .stats{margin-left:0}
+.hero.teejay .cta-row{justify-content:flex-start}
+.hero.teejay .stats{justify-content:flex-start}
+.hero-img img{width:100%;border-radius:18px;border:1px solid #c5a87388;display:block}
+.hero-cap{color:#b3a887;font-size:12px;font-family:Arial,sans-serif;margin-top:10px;text-align:center}
+.showreel-sec{text-align:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px;text-align:left}
+.steps div{border:1px solid #c5a87344;border-radius:16px;padding:24px;background:#14100a}
+.steps h3{font-family:'Playfair Display',serif;color:#e8c97a;font-size:19px;margin:0 0 10px}
+.steps p{color:#c9bfa9;line-height:1.7;font-size:14px;margin:0}
+.faq-list{max-width:640px;margin:32px auto 0;text-align:left}
+.faq-list p{border-top:1px solid #c5a87333;padding:18px 4px;color:#c9bfa9;line-height:1.7;font-size:14px;margin:0}
+.faq-list b{color:#f4efe4}
+@media(max-width:650px){.hero.teejay{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
